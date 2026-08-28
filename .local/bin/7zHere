@@ -1,0 +1,4 @@
+#!/usr/bin/bash
+  FILE=$1
+  OUTPUT=${FILE//\.zip/}
+  /usr/bin/7z x -o"${PWD}/${OUTPUT}" "${PWD}/${FILE}"

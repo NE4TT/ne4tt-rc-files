@@ -1,0 +1,27 @@
+#!/usr/bin/env bash
+
+SESSION=$(loginctl show-session $(loginctl | grep $(whoami) | awk '{print $1}') -p Type)
+WAYLAND="Type=wayland"
+X11="Type=x11"
+
+if [[ "$SESSION" == "$X11" ]]; then
+  MOVE_LEFT=1;
+
+  while [ true ]
+  do
+    if [ $MOVE_LEFT == 1 ];
+    then
+      MOVE_LEFT=0;
+      wtype mousemove_relative 10 0
+    else
+      MOVE_LEFT=1;
+      wtype mousemove_relative -- -10 0
+    fi
+    sleep 3s;
+  done
+elif [[ "$SESSION" == "$WAYLAND" ]]; then
+  echo "WAYLAND"
+else
+  echo "You're not using Wayland/X11... apparently..."
+fi
+

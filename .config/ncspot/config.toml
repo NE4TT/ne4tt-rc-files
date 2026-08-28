@@ -1,0 +1,4 @@
+use_nerdfont = true
+audio_cache = true
+audio_cache_size = 2048
+

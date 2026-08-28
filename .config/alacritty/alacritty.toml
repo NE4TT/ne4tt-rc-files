@@ -1,0 +1,35 @@
+# Start Alacritty Themes
+general.import = ["/home/chadba/.config/alacritty/colors/base16-mellow-purple-256.toml"]
+# End Alacritty Themes
+
+[cursor]
+blink_interval = 800
+
+  [cursor.style]
+  blinking = "Always"
+  shape = "Block"
+
+[font]
+size = 9
+
+  [font.normal]
+  family = "Monospace"
+  style = "regular"
+
+  [font.bold]
+  family = "Monospace"
+  style = "bold"
+
+  [font.italic]
+  family = "Monospace"
+  style = "italic"
+
+  [font.bold_italic]
+  family = "Monospace"
+  style = "bold italic"
+
+[window]
+decorations = "none"
+decorations_theme_variant = "Dark"
+dynamic_title = false
+opacity = 0.98
