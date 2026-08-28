@@ -1,5 +1,5 @@
 # Start Alacritty Themes
-general.import = ["/home/chadba/.config/alacritty/colors/base16-mellow-purple-256.toml"]
+general.import = ["~/.config/alacritty/colors/base16-mellow-purple-256.toml"]
 # End Alacritty Themes
 
 [cursor]

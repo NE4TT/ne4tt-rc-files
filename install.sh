@@ -62,10 +62,7 @@ ln -s "${PWD}/.config/nvim/coc-settings.json" ~/.config/nvim/coc-settings.json
 ln -s "${PWD}/.config/nvim/lua/config/lazy.lua" ~/.config/nvim/lua/config/lazy.lua
 
 # Plugins
-ln -s "${PWD}/.config/nvim/lua/plugins/formatters.lua" ~/.config/nvim/lua/plugins/formatters.lua
 ln -s "${PWD}/.config/nvim/lua/plugins/general.lua" ~/.config/nvim/lua/plugins/general.lua
-ln -s "${PWD}/.config/nvim/lua/plugins/javascript.lua" ~/.config/nvim/lua/plugins/javascript.lua
-ln -s "${PWD}/.config/nvim/lua/plugins/lsps.lua" ~/.config/nvim/lua/plugins/lsps.lua
 ln -s "${PWD}/.config/nvim/lua/plugins/nav.lua" ~/.config/nvim/lua/plugins/nav.lua
 ln -s "${PWD}/.config/nvim/lua/plugins/themes.lua" ~/.config/nvim/lua/plugins/themes.lua
 ln -s "${PWD}/.config/nvim/lua/plugins/webdev.lua" ~/.config/nvim/lua/plugins/webdev.lua
@@ -120,7 +117,6 @@ mkdir -p ~/.local/share/nvim/undo
 mkdir -p ~/.local/bin
 ln -s "${PWD}/.local/bin/7zHere" ~/.local/bin/
 ln -s "${PWD}/.local/bin/colorlist" ~/.local/bin/
-ln -s "${PWD}/.local/bin/docker-compose" ~/.local/bin/
 ln -s "${PWD}/.local/bin/gitDiffWrapper" ~/.local/bin/
 ln -s "${PWD}/.local/bin/mktouch" ~/.local/bin/
 ln -s "${PWD}/.local/bin/NESRip" ~/.local/bin/

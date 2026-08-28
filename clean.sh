@@ -47,10 +47,7 @@ rm ~/.config/nvim/init.lua
 
 rm ~/.config/nvim/lua/config/lazy.lua
 
-rm  ~/.config/nvim/lua/plugins/formatters.lua
 rm  ~/.config/nvim/lua/plugins/general.lua
-rm  ~/.config/nvim/lua/plugins/javascript.lua
-rm  ~/.config/nvim/lua/plugins/lsps.lua
 rm  ~/.config/nvim/lua/plugins/nav.lua
 rm  ~/.config/nvim/lua/plugins/themes.lua
 rm  ~/.config/nvim/lua/plugins/webdev.lua
@@ -96,7 +93,6 @@ rm ~/.config/.gitignore_global
 #
 rm ~/.local/bin/7zHere
 rm ~/.local/bin/colorlist
-rm ~/.local/bin/docker-compose
 rm ~/.local/bin/gitDiffWrapper
 rm ~/.local/bin/mktouch
 rm ~/.local/bin/NESRip
@@ -104,4 +100,8 @@ rm ~/.local/bin/randoMouse
 rm ~/.local/bin/UpdateTaoQuoteFile.sh
 rm ~/.local/bin/nigelkube.sh
 rm ~/.local/bin/dudeQuote.sh
+rm ~/.local/bin/marcusQuote.sh
+rm ~/.local/bin/animeQuote.sh
 rm ~/.local/dudeDeChing.txt
+rm ~/.local/marcusQuotes.txt
+rm ~/.local/animeQuotes.txt

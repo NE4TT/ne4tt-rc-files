@@ -9,7 +9,7 @@ bindkey -v
 # The following lines were added by compinstall
 
 zstyle ':completion:*' completer _complete _ignored _approximate
-zstyle :compinstall filename '/home/chadba-fedora/.config/zsh/.zshrc'
+zstyle :compinstall filename "$HOME/.config/zsh/.zshrc"
 
 autoload -Uz compinit
 compinit
@@ -86,3 +86,6 @@ export SDKMAN_DIR="$HOME/.sdkman"
 
 # Gets a heartfelt anime quote
 bash $HOME/.local/bin/animeQuote.sh
+
+# opencode
+export PATH="$HOME/.opencode/bin:$PATH"

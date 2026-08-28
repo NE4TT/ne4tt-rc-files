@@ -1,24 +1,20 @@
 return {
   { 'neovim/nvim-lspconfig' },
   {
-    "nvim-ts-autotag",
+    'windwp/nvim-ts-autotag',
     config = function()
-        require('nvim-ts-autotag').setup({
-          opts = {
-            -- Defaults
-            enable_close = false, -- Auto close tags
-            enable_rename = true, -- Auto rename pairs of tags
-            enable_close_on_slash = false -- Auto close on trailing </
+      require('nvim-ts-autotag').setup({
+        opts = {
+          enable_close = false,
+          enable_rename = true,
+          enable_close_on_slash = false,
+        },
+        per_filetype = {
+          html = {
+            enable_close = true,
           },
-          -- Also override individual filetype configs, these take priority.
-          -- Empty by default, useful if one of the "opts" global settings
-          -- doesn't work well in a specific filetype
-          per_filetype = {
-            ["html"] = {
-              enable_close = true
-            }
-          }
-        })
+        },
+      })
     end
   },
   {
@@ -54,19 +50,5 @@ return {
             },
         }
     end
-  },
-  {
-	  'windwp/nvim-ts-autotag',
-	  config = function()
-	    -- Defaults
-	    enable_close = false -- Auto close tags
-	    enable_rename = true -- Auto rename pairs of tags
-	    enable_close_on_slash = false -- Auto close on trailing </
-
-	  -- Also override individual filetype configs, these take priority.
-	  -- Empty by default, useful if one of the "opts" global settings
-	  -- doesn't work well in a specific filetype
-	  per_filetype = {}
-	  end
   },
 }

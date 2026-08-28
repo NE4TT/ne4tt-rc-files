@@ -16,6 +16,26 @@ return {
       config = function()
         local builtin = require('telescope.builtin')
         local actions = require('telescope.actions')
+
+        require('telescope').setup({
+          defaults = {
+            file_ignore_patterns = { '.git/', 'node_modules/', 'build/', 'dist/' },
+            mappings = {
+              i = {
+                ['<c-d>'] = actions.delete_buffer,
+              },
+              n = {
+                ['dd'] = actions.delete_buffer,
+              },
+            },
+          },
+          pickers = {
+            find_files = {
+              hidden = true,
+            },
+          },
+        })
+
         -- mimic CtrlP
         vim.keymap.set('n', '<C-p>', builtin.find_files, { desc = 'Telescope find files' })
         vim.keymap.set('n', '<leader>ff', builtin.find_files, { desc = 'Telescope find files' })
@@ -29,25 +49,7 @@ return {
 
         vim.keymap.set('n', '<leader>fh', builtin.help_tags, { desc = 'Telescope help tags' })
 
-        vim.keymap.set('v', '<leader>fv', 'y<ESC>:Telescope live_grep default_text=<c-r>0<CR>', default_opts)
-
-        defaults = {
-          file_ignore_patterns = { ".git/", "node_modules/", "build/", "dist/" },
-          mappings = {
-            i = {
-              ["<c-d>"] = actions.delete_buffer,
-            },
-            n = {
-              ["dd"] = actions.delete_buffer,
-            }
-          }
-        }
-
-        pickers = {
-          find_files = {
-            hidden = true
-          },
-        }
+        vim.keymap.set('v', '<leader>fv', 'y<ESC>:Telescope live_grep default_text=<c-r>0<CR>', { silent = true })
 
       end
   },

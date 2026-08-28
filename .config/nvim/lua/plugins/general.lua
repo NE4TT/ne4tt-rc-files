@@ -1,5 +1,3 @@
-wulf_node_path = '~/.nvm/versions/node/v23.11.0/bin/node'
-
 return {
   {
     'neoclide/coc.nvim',

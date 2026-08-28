@@ -3,7 +3,7 @@ require("config.lazy")
 ------------------------------------------------
 -- Variables
 ------------------------------------------------
-vim.g.wulf_node_path = '/home/chadba/.nvm/versions/node/v23.11.0/bin'
+vim.g.wulf_node_path = vim.fn.expand('~/.nvm/versions/node/v23.11.0/bin')
 
 -- This is how to start the ts lsp manually, COC is handling most of this so it's not neede
 -- vim.lsp.start({

@@ -4,6 +4,6 @@
   Y=$2
   TITLE=$4
 
-  cd /home/wulfex/Downloads/INL-retro-progdump/host
+  cd "$HOME/Downloads/INL-retro-progdump/host"
 
-  ./inlretro -s ./scripts/inlretro2.lua -c NES -m $MAPPER -x $X -y $Y -d /home/wulfex/Documents/Games/NES/$4.nes 
+  ./inlretro -s ./scripts/inlretro2.lua -c NES -m "$MAPPER" -x "$X" -y "$Y" -d "$HOME/Documents/Games/NES/$4.nes"
