@@ -45,8 +45,8 @@ return {
         options = {
           icons_enabled = true,
           theme = 'auto',
-          section_separators = { left = '', right = '' },
-          component_separators = { right = '' } or { left = '' },
+          section_separators = { left = '', right = '' },
+          component_separators = { right = '' } or { left = '' },
           disabled_filetypes = {
             statusline = {},
             winbar = {},

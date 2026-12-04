@@ -44,6 +44,7 @@ rm ~/.config/ncspot/config.toml
 ##
 rm ~/.config/nvim/coc-settings.json
 rm ~/.config/nvim/init.lua
+rm ~/.config/nvim/init.vim
 
 rm ~/.config/nvim/lua/config/lazy.lua
 

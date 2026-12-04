@@ -30,7 +30,9 @@ ln -s "${PWD}/.config/Code/User/snippets/vetur/snippets/typescript-class-compone
 mkdir -p ~/.config/cowsay/cows
 ln -s "${PWD}/.config/cowsay/cows/bowlingball.cow" ~/.config/cowsay/cows/bowlingball.cow
 ln -s "${PWD}/.config/cowsay/cows/marcus.cow" ~/.config/cowsay/cows/marcus.cow
+ln -s "${PWD}/.config/cowsay/cows/og_marcus.cow" ~/.config/cowsay/cows/og_marcus.cow
 ln -s "${PWD}/.config/cowsay/cows/rem.cow" ~/.config/cowsay/cows/rem.cow
+ln -s "${PWD}/.config/cowsay/cows/rem2.cow" ~/.config/cowsay/cows/rem2.cow
 
 ##
 # Fontconfig
@@ -56,6 +58,7 @@ mkdir -p ~/.config/nvim/lua/config
 
 # Main Files
 ln -s "${PWD}/.config/nvim/init.lua" ~/.config/nvim/init.lua
+ln -s "${PWD}/.config/nvim/init.vim" ~/.config/nvim/init.vim
 ln -s "${PWD}/.config/nvim/coc-settings.json" ~/.config/nvim/coc-settings.json
 
 # Config

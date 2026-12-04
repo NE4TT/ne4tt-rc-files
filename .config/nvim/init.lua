@@ -28,12 +28,12 @@ vim.api.nvim_set_keymap('n', '<C-c>', '<Nop>', { noremap = true })
 vim.api.nvim_set_keymap('n', '<silent> <Esc><Esc>', ':nohlsearch<CR>', { noremap = true })
 
 -- NERDTree Config
--- vim.api.nvim_set_keymap('n', '<C-n>t', ':NERDTreeToggle<CR>', { noremap = true })
+vim.api.nvim_set_keymap('n', '<C-n>t', ':CHADopen<CR>', { noremap = true })
 -- vim.api.nvim_set_keymap('n', '<C-n>f', ':NERDTreeFind<CR>', { noremap = true })
 
 -- Oil Config
-vim.keymap.set("n", "-", "<CMD>Oil<CR>", { desc = "Open parent directory" })
-vim.keymap.set("n", "<C-n>t", "<CMD>Oil<CR>", { desc = "Open parent directory" })
+-- vim.keymap.set("n", "-", "<CMD>Oil<CR>", { desc = "Open parent directory" })
+-- vim.keymap.set("n", "<C-n>t", "<CMD>Oil<CR>", { desc = "Open parent directory" })
 
 -- COC Config
 vim.api.nvim_set_keymap('n', '<silent> <space>j', ':<C-u>CocNext<CR>', { noremap = true })
@@ -65,6 +65,11 @@ vim.api.nvim_set_keymap('n', '<leader>ac', '<Plug>(coc-codeaction)', {})
 vim.api.nvim_set_keymap('n', '<Esc><Esc>', ':set hlsearch!<CR>', { noremap = true, silent = true })
 vim.api.nvim_set_keymap( 'n', '<leader>fw', '<cmd>lua require(\'telescope.builtin\').grep_string({search = vim.fn.expand("<cword>")})<cr>', {})
 
+-- CtrlP config
+vim.g.ctrlp_custom_ignore = {
+  dir  = '\\v[\\/]\\.(git|hg|svn|node_modules|build)$',
+}
+
 ------------------------------------------------
 -- Vim Configs
 ------------------------------------------------
@@ -83,11 +88,11 @@ vim.opt.relativenumber = true
 vim.opt.termguicolors = true
 vim.opt.background = 'dark'
 
-vim.cmd("colorscheme catppuccin-mocha")
+vim.cmd("colorscheme strawberry-dark")
 vim.opt.listchars = { eol = '¬', tab = '>·', trail = '~', extends = '>', precedes = '<', space = '·' }
 -- vim.opt.list = true
 vim.opt.wildmenu = true
--- vim.opt.wildignore:append("*/node_modules/*,*/platforms/*,*/platform-tools/*,*/www/*,*/plugins/*,*/selenium/*,*/docs/*,*/dist/*,*/out/*")
+vim.opt.wildignore:append("*/node_modules/*,*/platforms/*,*/platform-tools/*,*/www/*,*/plugins/*,*/selenium/*,*/docs/*,*/dist/*,*/out/*")
 vim.opt.exrc = true
 vim.opt.spell = false
 vim.opt.spelllang = 'en_us'
